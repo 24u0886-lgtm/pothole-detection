@@ -1,0 +1,9 @@
+streamlit>=1.20.0
+ultralytics>=8.0.0
+opencv-python-headless>=4.7.0
+Pillow>=9.0.0
+numpy>=1.23.0
+
+# Optional (if using GPU and torch needed by ultralytics):
+# torch (install the version compatible with your CUDA / macOS):
+# For CPU-only macOS use: pip install torch --index-url https://download.pytorch.org/whl/cpu
